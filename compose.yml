@@ -1,7 +1,7 @@
 ---
 services:
   db:
-    image:dbimage hema1priya:pythonapp
+    image: hema1priya/pythonapp:db
     deploy:
       replicas: 1
     ports:
@@ -10,7 +10,7 @@ services:
       - mynetwork
 
   auth_service:
-    image: authimage hema1priya:pythonapp
+    image: hema1priya/pythonapp:auth
     deploy:
       replicas: 1
     ports:
@@ -22,7 +22,7 @@ services:
     
 
   book_service:
-    image: bookimage hema1priya:pythonapp
+    image: hema1priya/pythonapp:db:book
     deploy:
       replicas: 1
     ports:
@@ -32,7 +32,7 @@ services:
     depends_on:
       - db
   borrow_service:
-    image: borrowimage hema1priya:pythonapp
+    image: hema1priya/pythonapp:borrow
     deploy:
       replicas: 1
     ports:
@@ -43,7 +43,7 @@ services:
       - db
 
   frontend:
-    image: appimage hema1priya:pythonapp
+    image: hema1priya/pythonapp:app
     deploy:
       replicas: 1
     ports:
