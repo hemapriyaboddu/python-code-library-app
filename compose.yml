@@ -1,7 +1,7 @@
 ---
 services:
   db:
-    image: shaikmustafa/arshad:db
+    image: python-app:latest
     deploy:
       replicas: 1
     ports:
