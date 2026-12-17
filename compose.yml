@@ -22,7 +22,7 @@ services:
     
 
   book_service:
-    image: hema1priya/pythonapp:db:book
+    image: hema1priya/pythonapp:book
     deploy:
       replicas: 1
     ports:
